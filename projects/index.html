@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected application projects by Dasun Weerawardhana.">
+  <meta name="theme-color" content="#080D12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Dasun Weerawardhana">
+  <meta property="og:description" content="Selected application projects by Dasun Weerawardhana.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Projects | Dasun Weerawardhana</title>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="progress"></div>
+
+  <nav class="navbar" aria-label="Primary navigation">
+    <div class="nav-container">
+      <a href="../home/index.html" class="brand">DASUN<span>.</span></a>
+      <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="primary-links">
+        <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links links" id="primary-links">
+        <a href="../home/index.html">Home</a>
+        <a href="../about/index.html">About</a>
+        <a href="../skills/index.html">Skills</a>
+        <a href="../experience/index.html">Experience</a>
+        <a href="../education/index.html">Education</a>
+        <a href="../projects/index.html" class="active" aria-current="page">Projects</a>
+        <a href="../certifications/index.html">Certifications</a>
+        <a href="../contact/index.html">Contact</a>
+      </div>
+      <button class="theme-toggle" id="theme" type="button" role="switch" aria-checked="false" aria-label="Light theme">
+        <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="eyebrow"><span class="status-dot"></span>PROJECTS / 001</div>
+      <h1>Selected projects</h1>
+      <p>Software and proof-of-concept projects across Android, Flutter and smart farming. Project visuals below are illustrations, not product screenshots.</p>
+    </header>
+
+    <section class="section-container projects-section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <span class="section-label">SOFTWARE &amp; PROOF OF CONCEPT</span>
+        <h2 id="projects-title">A selection of my work</h2>
+        <p>Individual repository links and project screenshots can be added when they are available.</p>
+      </div>
+      <div class="content-grid project-grid">
+        <article class="content-card project-card">
+          <img class="project-image" src="../assets/images/projects/knowly.svg" alt="Illustrative artwork for Knowly Android LMS" width="640" height="360">
+          <span class="card-index">ANDROID / LEARNING</span>
+          <h3>Knowly Android LMS</h3>
+          <p>An Android learning-management project.</p>
+          <ul class="tags"><li>Android</li><li>LMS</li></ul>
+        </article>
+        <article class="content-card project-card">
+          <img class="project-image" src="../assets/images/projects/chat.svg" alt="Illustrative artwork for the Real-Time Chat Application" width="640" height="360">
+          <span class="card-index">APPLICATION / COMMUNICATION</span>
+          <h3>Real-Time Chat Application</h3>
+          <p>A chat application project centered on real-time conversations.</p>
+          <ul class="tags"><li>Chat application</li><li>Technology details unavailable</li></ul>
+        </article>
+        <article class="content-card project-card">
+          <img class="project-image" src="../assets/images/projects/wellbeing.svg" alt="Illustrative artwork for the Global Wellbeing Index App" width="640" height="360">
+          <span class="card-index">APPLICATION / WELLBEING</span>
+          <h3>Global Wellbeing Index App</h3>
+          <p>An application project related to the Global Wellbeing Index.</p>
+          <ul class="tags"><li>Mobile application</li><li>Technology details unavailable</li></ul>
+        </article>
+        <article class="content-card project-card">
+          <img class="project-image" src="../assets/images/projects/flutter.svg" alt="Illustrative artwork for Flutter projects" width="640" height="360">
+          <span class="card-index">CROSS-PLATFORM / APPS</span>
+          <h3>Flutter Projects</h3>
+          <p>A collection of Flutter application projects.</p>
+          <ul class="tags"><li>Flutter</li><li>Mobile development</li></ul>
+        </article>
+        <article class="content-card project-card">
+          <img class="project-image" src="../assets/images/projects/tomato-smart-farm.svg" alt="Illustrative artwork for Tomato Smart Farm POC" width="640" height="360">
+          <span class="card-index">PROOF OF CONCEPT / SMART FARMING</span>
+          <h3>Tomato Smart Farm POC</h3>
+          <p>A proof-of-concept project focused on smart tomato farming.</p>
+          <ul class="tags"><li>Smart farming</li><li>Technology details unavailable</li></ul>
+        </article>
+      </div>
+      <div class="projects-note">
+        <span class="section-label">SOURCE LINKS</span>
+        <p>Project-specific GitHub repositories were not present in the portfolio data, so no repository URLs are assumed.</p>
+        <a class="btn btn-outline" href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer">Visit GitHub Profile ↗</a>
+      </div>
+    </section>
+
+    <section class="section-container page-cta">
+      <span class="section-label">NEXT</span>
+      <h2>Want to discuss a project?</h2>
+      <p>Get in touch to talk about application development, networking or cybersecurity.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="../contact/index.html">Contact Me ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <a href="../home/index.html" class="brand">DASUN<span>.</span></a>
+      <p>Cybersecurity · Network Security · IT Infrastructure</p>
+      <div class="footer-links">
+        <a href="../contact/index.html">Contact</a>
+        <a href="https://www.linkedin.com/in/dasunweerawardhana" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <span class="copyright">&copy; 2026 Dasun Weerawardhana. All rights reserved.</span>
+    </div>
+  </footer>
+  <button class="back-top" id="top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

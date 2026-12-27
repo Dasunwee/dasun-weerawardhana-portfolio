@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14232B"/>
+      <stop offset="1" stop-color="#080D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#bg)"/>
+  <path d="M55 291h530" stroke="#23313B"/>
+  <path d="M106 291V79M534 291V79M106 79h428" stroke="#43D9A0" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M153 290c13-72 27-113 57-144 28-29 57-42 111-50M486 290c-12-66-25-110-53-140-25-27-53-42-100-53" stroke="#43D9A0" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M256 205c-38-31-79-31-101-5 34 34 68 39 101 5ZM385 173c38-31 79-31 101-5-34 34-68 39-101 5Z" fill="#43D9A0" fill-opacity=".18" stroke="#43D9A0" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M321 215c-34-36-39-73 0-101 39 28 34 65 0 101Z" fill="#43D9A0" fill-opacity=".24" stroke="#43D9A0" stroke-width="2"/>
+  <path d="M320 215v76" stroke="#43D9A0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M320 294c-43-1-76-22-76-52 43-12 76 6 76 52ZM321 294c43-1 76-22 76-52-43-12-76 6-76 52Z" fill="#43D9A0" fill-opacity=".2" stroke="#43D9A0" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="472" cy="91" r="24" fill="#101922" stroke="#43D9A0" stroke-opacity=".65"/>
+  <path d="M472 79v12l9 5" stroke="#43D9A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M471 59v-8M495 91h8M465 91h-8" stroke="#43D9A0" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+  <rect x="440" y="133" width="64" height="8" rx="4" fill="#23313B"/>
+  <rect x="440" y="151" width="48" height="8" rx="4" fill="#43D9A0" fill-opacity=".55"/>
+</svg>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Dasun Weerawardhana's professional certifications and learning in cybersecurity, networking, cloud technologies and IT infrastructure.">
+  <meta name="theme-color" content="#080D12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Certifications &amp; Learning | Dasun Weerawardhana">
+  <meta property="og:description" content="Explore Dasun Weerawardhana's professional certifications and learning in cybersecurity, networking, cloud technologies and IT infrastructure.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <title>Certifications &amp; Learning | Dasun Weerawardhana</title>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="certifications-data.js" defer></script>
+  <script src="certifications-page.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav class="navbar" aria-label="Primary navigation">
+  <div class="nav-container">
+    <a href="../home/index.html" class="brand">DASUN<span>.</span></a>
+    <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="primary-links">
+      <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
+    </button>
+    <div class="nav-links links" id="primary-links">
+      <a href="../home/index.html">Home</a><a href="../about/index.html">About</a>
+      <a href="../skills/index.html">Skills</a><a href="../experience/index.html">Experience</a>
+      <a href="../education/index.html">Education</a>
+      <a href="../certifications/index.html" class="active" aria-current="page">Certifications</a>
+      <a href="../contact/index.html">Contact</a>
+    </div>
+    <button class="theme-toggle" id="theme" type="button" role="switch" aria-checked="false" aria-label="Light theme">
+      <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>
+    </button>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-hero credentials-hero">
+    <div class="eyebrow"><span class="status-dot"></span>PROFESSIONAL DEVELOPMENT</div>
+    <h1>Certifications &amp; Learning</h1>
+    <p>Continuously expanding my knowledge in Cybersecurity, Network Security, Enterprise Networking, Cloud Technologies, and IT Infrastructure.</p>
+    <div class="credential-stats" id="credential-stats" aria-label="Credential statistics"></div>
+  </header>
+
+  <section class="section-container featured-section" aria-labelledby="featured-title">
+    <div class="section-heading">
+      <span class="section-label">CAREER-RELEVANT HIGHLIGHTS</span>
+      <h2 id="featured-title">Featured Certifications</h2>
+      <p>Selected certifications and learning achievements across security, networking, and cloud.</p>
+    </div>
+    <div class="content-grid credential-grid featured-grid" id="featured-credentials"></div>
+  </section>
+
+  <section class="section-container catalog-section" aria-labelledby="catalog-title">
+    <div class="section-heading">
+      <span class="section-label">EXPLORE THE CATALOG</span>
+      <h2 id="catalog-title">All Credentials</h2>
+      <p>Search and filter the complete collection by title, issuer, or category.</p>
+    </div>
+    <form class="credential-filters" id="credential-filters" role="search">
+      <div class="filter-field filter-search">
+        <label for="credential-search">Search credentials</label>
+        <input id="credential-search" name="search" type="search" placeholder="Search title or issuer" autocomplete="off">
+      </div>
+      <div class="filter-field">
+        <label for="category-filter">Category</label>
+        <select id="category-filter" name="category">
+          <option value="">All categories</option>
+          <option>Cybersecurity &amp; Network Security</option>
+          <option>Networking &amp; Infrastructure</option>
+          <option>Microsoft &amp; System Administration</option>
+          <option>Cloud &amp; AI Security</option>
+          <option>Programming &amp; Development</option>
+          <option>Other Professional Development</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="issuer-filter">Issuer</label>
+        <select id="issuer-filter" name="issuer">
+          <option value="">All issuers</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="sort-filter">Sort by issue date</label>
+        <select id="sort-filter" name="sort">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
+      </div>
+      <button class="btn btn-outline clear-filters" id="clear-filters" type="reset">Clear filters</button>
+    </form>
+    <div class="results-summary" aria-live="polite" aria-atomic="true">
+      <p id="results-count"></p>
+    </div>
+    <div class="content-grid credential-grid" id="all-credentials"></div>
+    <div class="empty-state" id="empty-state" hidden>
+      <span class="empty-icon" aria-hidden="true">⌕</span>
+      <h3>No matching credentials</h3>
+      <p>Try another search term or clear the filters to see the full collection.</p>
+      <button class="btn btn-primary" type="button" id="empty-clear">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="section-container page-cta">
+    <span class="section-label">ALWAYS LEARNING</span>
+    <h2>Knowledge grows through practice.</h2>
+    <p>Continuing to build on my learning across Cybersecurity, Network Security, Enterprise Networking, Cloud Security, and IT Infrastructure.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="../skills/index.html">Explore My Skills ↗</a></div>
+  </section>
+</main>
+
+<dialog class="certificate-modal" id="certificate-modal" aria-labelledby="certificate-modal-title">
+  <div class="modal-header">
+    <h2 id="certificate-modal-title"></h2>
+    <button class="modal-close" id="certificate-modal-close" type="button" aria-label="Close certificate preview">×</button>
+  </div>
+  <img id="certificate-modal-image" alt="">
+</dialog>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <a href="../home/index.html" class="brand">DASUN<span>.</span></a><p>Cybersecurity · Network Security · IT Infrastructure</p>
+    <div class="footer-links"><a href="../contact/index.html">Contact</a><a href="https://www.linkedin.com/in/dasunweerawardhana" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    <span class="copyright">&copy; 2026 Dasun Weerawardhana. All rights reserved.</span>
+  </div>
+</footer>
+<button class="back-top" id="top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

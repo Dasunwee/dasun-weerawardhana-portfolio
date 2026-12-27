@@ -32,6 +32,19 @@
   box-sizing: border-box;
 }
 
+.icon-svg {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  vertical-align: middle;
+}
+
+.btn > .icon-svg {
+  width: 16px;
+  height: 16px;
+}
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 100px;
@@ -231,18 +244,18 @@ ul {
   transition: transform var(--transition);
 }
 
-.theme-toggle-thumb::before {
-  font-size: 15px;
-  line-height: 1;
-  content: "☾";
+.theme-toggle-thumb .icon-svg {
+  width: 14px;
+  height: 14px;
 }
 
 .theme-toggle[aria-checked="true"] .theme-toggle-thumb {
   transform: translateX(24px);
 }
 
-.theme-toggle[aria-checked="true"] .theme-toggle-thumb::before {
-  content: "☼";
+.theme-toggle[aria-checked="true"] .theme-icon-moon,
+.theme-toggle[aria-checked="false"] .theme-icon-sun {
+  display: none;
 }
 
 .theme-toggle:hover .theme-toggle-track {
@@ -488,7 +501,14 @@ section {
 }
 
 .shield span {
+  display: grid;
+  place-items: center;
   transform: rotate(-45deg);
+}
+
+.shield span .icon-svg {
+  width: 48px;
+  height: 48px;
 }
 
 .identity-card h2 {
@@ -573,8 +593,17 @@ section {
 }
 
 .highlight-icon {
+  display: inline-flex;
+  width: 25px;
+  height: 25px;
+  align-items: center;
   color: var(--accent);
   font-size: 25px;
+}
+
+.highlight-icon .icon-svg {
+  width: 25px;
+  height: 25px;
 }
 
 .journey-highlight h3 {
@@ -643,6 +672,11 @@ section {
   color: var(--accent);
   font-size: 32px;
   margin: 22px 0 12px;
+}
+
+.focus-icon .icon-svg {
+  width: 32px;
+  height: 32px;
 }
 
 .focus-card h3 {
@@ -836,8 +870,16 @@ section {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--muted);
   transition: var(--transition);
+}
+
+.footer-links .icon-svg {
+  width: 15px;
+  height: 15px;
 }
 
 .footer-links a:hover {
@@ -852,13 +894,15 @@ section {
   bottom: 25px;
   width: 43px;
   height: 43px;
+  display: grid;
+  place-items: center;
 
   background: var(--accent);
   color: #080D12;
 
   border: none;
   border-radius: 10px;
-  font-size: 22px;
+  font-size: 0;
   cursor: pointer;
 
   opacity: 0;
@@ -866,6 +910,11 @@ section {
   transform: translateY(10px);
   transition: var(--transition);
   z-index: 90;
+}
+
+.back-top .icon-svg {
+  width: 22px;
+  height: 22px;
 }
 
 .back-top.visible {

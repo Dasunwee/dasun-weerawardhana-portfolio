@@ -15,6 +15,8 @@
 <title>Education | Dasun Weerawardhana</title>
 <link rel="stylesheet" href="../site.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../cv-popup.css">
+<script src="../cv-popup.js" defer></script>
 <script src="script.js" defer></script>
 </head>
 <body class="education-page">
@@ -33,7 +35,7 @@
       <a href="../certifications/index.html">Certifications</a><a href="../contact/index.html">Contact</a>
     </div>
     <button class="theme-toggle" id="theme" type="button" role="switch" aria-checked="false" aria-label="Light theme">
-      <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"></span></span>
+      <span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"><svg class="icon-svg theme-icon-moon"><use href="../assets/images/icons.svg#icon-moon"></use></svg><svg class="icon-svg theme-icon-sun"><use href="../assets/images/icons.svg#icon-sun"></use></svg></span></span>
     </button>
   </div>
 </nav>
@@ -64,7 +66,7 @@
     <div class="content-grid communities-grid">
       <article class="content-card community-card community-card-featured">
         <div class="community-card-top">
-          <span class="community-icon" aria-hidden="true">◈</span>
+          <span class="community-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-shield-check"></use></svg></span>
           <span class="date"><time datetime="2025-01">JAN 2025</time> – PRESENT</span>
         </div>
         <span class="community-role">Cybersecurity Community Participant</span>
@@ -73,7 +75,7 @@
       </article>
       <article class="content-card community-card">
         <div class="community-card-top">
-          <span class="community-icon" aria-hidden="true">⌘</span>
+          <span class="community-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-network"></use></svg></span>
           <span class="date"><time datetime="2023-04">APR 2023</time> – <time datetime="2026-02">FEB 2026</time></span>
         </div>
         <span class="community-role">IT Community Contributor</span>
@@ -82,7 +84,7 @@
       </article>
       <article class="content-card community-card">
         <div class="community-card-top">
-          <span class="community-icon" aria-hidden="true">◎</span>
+          <span class="community-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-users"></use></svg></span>
           <span class="date"><time datetime="2023-03">MAR 2023</time> – <time datetime="2026-02">FEB 2026</time></span>
         </div>
         <span class="community-role">Student Community Participant</span>
@@ -91,7 +93,7 @@
       </article>
       <article class="content-card community-card">
         <div class="community-card-top">
-          <span class="community-icon" aria-hidden="true">▧</span>
+          <span class="community-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-camera"></use></svg></span>
           <span class="date"><time datetime="2022-11">NOV 2022</time> – <time datetime="2026-02">FEB 2026</time></span>
         </div>
         <span class="community-role">Creative Media Community Member</span>
@@ -100,21 +102,45 @@
       </article>
     </div>
   </section>
+  <section class="section-container campus-memories-section" aria-labelledby="campus-memories-title">
+    <div class="section-heading">
+      <span class="section-label">CAMPUS LIFE &amp; MEMORIES</span>
+      <h2 id="campus-memories-title">Beyond the Classroom.</h2>
+      <p>Beyond academics, the people and experiences that made my campus journey memorable.</p>
+    </div>
+    <figure class="content-card campus-memory-card">
+      <img
+        class="campus-memory-image"
+        src="../assets/images/horizon-badge-photo-day.jpg"
+        alt="Badge Photo Day with university friends at Horizon Campus"
+        width="7952"
+        height="5304"
+        loading="lazy"
+        decoding="async">
+      <figcaption class="campus-memory-caption">
+        <div>
+          <h3>Badge Photo Day – Horizon Campus</h3>
+          <p>A memorable moment with my university friends, celebrating the connections and experiences that shaped my campus journey.</p>
+        </div>
+        <span class="memory-caption-label">HORIZON CAMPUS</span>
+      </figcaption>
+    </figure>
+  </section>
   <section class="section-container page-cta">
     <span class="section-label">KEEP IN TOUCH</span>
     <h2>Let’s connect.</h2>
     <p>I’m always interested in learning, sharing ideas and connecting with others in technology.</p>
-    <div class="hero-actions"><a class="btn btn-primary" href="../contact/index.html">Contact Me ↗</a></div>
+    <div class="hero-actions"><a class="btn btn-primary" href="../contact/index.html">Contact Me <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a></div>
   </section>
 </main>
 <footer class="site-footer">
   <div class="footer-container">
     <a href="../home/index.html" class="brand">DASUN<span>.</span></a><p>Cybersecurity · Network Security · IT Infrastructure</p>
-    <div class="footer-links"><a href="../contact/index.html">Contact</a><a href="https://www.linkedin.com/in/dasunweerawardhana" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    <div class="footer-links"><a href="../contact/index.html">Contact</a><a href="https://www.linkedin.com/in/dasunweerawardhana" target="_blank" rel="noopener noreferrer"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-linkedin"></use></svg>LinkedIn</a><a href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-github"></use></svg>GitHub</a></div>
     <span class="copyright">&copy; 2026 Dasun Weerawardhana. All rights reserved.</span>
   </div>
 </footer>
-<button class="back-top" id="top" type="button" aria-label="Back to top">↑</button>
+<button class="back-top" id="top" type="button" aria-label="Back to top"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up"></use></svg></button>
 </body>
 </html>
 

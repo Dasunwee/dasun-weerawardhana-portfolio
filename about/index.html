@@ -23,6 +23,8 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../cv-popup.css">
+  <script src="../cv-popup.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 
@@ -62,7 +64,10 @@
     <button class="theme-toggle" id="theme" type="button"
       role="switch" aria-checked="false" aria-label="Light theme">
       <span class="theme-toggle-track" aria-hidden="true">
-        <span class="theme-toggle-thumb"></span>
+        <span class="theme-toggle-thumb">
+          <svg class="icon-svg theme-icon-moon"><use href="../assets/images/icons.svg#icon-moon"></use></svg>
+          <svg class="icon-svg theme-icon-sun"><use href="../assets/images/icons.svg#icon-sun"></use></svg>
+        </span>
       </span>
     </button>
 
@@ -108,7 +113,7 @@
 
       <div class="hero-actions">
         <a href="../experience/index.html" class="btn btn-primary">
-          My Experience <span>↗</span>
+          My Experience <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg>
         </a>
 
         <a href="../contact/index.html" class="btn btn-outline">
@@ -128,7 +133,7 @@
 
       <div class="identity-icon">
         <div class="shield">
-          <span>⌘</span>
+          <span><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-shield-check"></use></svg></span>
         </div>
       </div>
 
@@ -212,7 +217,7 @@
       </div>
 
       <aside class="journey-highlight card">
-        <span class="highlight-icon">✦</span>
+        <span class="highlight-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-sparkles"></use></svg></span>
         <h3>My Career Direction</h3>
         <p>
           To grow as a Cybersecurity Professional, specializing
@@ -250,7 +255,7 @@
 
         <div class="card-number">01 / PRIMARY FOCUS</div>
 
-        <div class="focus-icon">◈</div>
+        <div class="focus-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-shield-check"></use></svg></div>
 
         <h3>Cybersecurity & Network Security</h3>
 
@@ -276,7 +281,7 @@
 
         <div class="card-number">02 / TECHNICAL FOCUS</div>
 
-        <div class="focus-icon">⌘</div>
+        <div class="focus-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-network"></use></svg></div>
 
         <h3>Networking & Infrastructure</h3>
 
@@ -301,7 +306,7 @@
 
         <div class="card-number">03 / TECHNICAL FOCUS</div>
 
-        <div class="focus-icon">▣</div>
+        <div class="focus-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-server"></use></svg></div>
 
         <h3>System Administration</h3>
 
@@ -326,7 +331,7 @@
 
         <div class="card-number">04 / SUPPORTING EXPERIENCE</div>
 
-        <div class="focus-icon">⚙</div>
+        <div class="focus-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-settings"></use></svg></div>
 
         <h3>IT Support & Operations</h3>
 
@@ -419,7 +424,7 @@
         <a href="https://www.linkedin.com/in/dasunweerawardhana"
           target="_blank" rel="noopener noreferrer"
           class="btn btn-primary">
-          Connect on LinkedIn ↗
+          Connect on LinkedIn <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-external-link"></use></svg>
         </a>
 
       </div>
@@ -451,7 +456,7 @@
 
     <div class="hero-actions">
       <a href="../contact/index.html" class="btn btn-primary">
-        Get in Touch ↗
+        Get in Touch <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg>
       </a>
 
       <a href="../skills/index.html" class="btn btn-outline">
@@ -479,9 +484,9 @@
     <div class="footer-links">
       <a href="../contact/index.html">Contact</a>
       <a href="https://www.linkedin.com/in/dasunweerawardhana"
-        target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        target="_blank" rel="noopener noreferrer"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-linkedin"></use></svg>LinkedIn</a>
       <a href="https://github.com/Dasunwee"
-        target="_blank" rel="noopener noreferrer">GitHub</a>
+        target="_blank" rel="noopener noreferrer"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-github"></use></svg>GitHub</a>
     </div>
 
     <span class="copyright">
@@ -494,7 +499,7 @@
 
 <button class="back-top" id="top"
   type="button" aria-label="Back to top">
-  ↑
+  <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up"></use></svg>
 </button>
 
 </body>

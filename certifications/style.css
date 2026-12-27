@@ -212,6 +212,11 @@
   color: var(--accent);
 }
 
+.credential-action .icon-svg {
+  width: 14px;
+  height: 14px;
+}
+
 .credential-filters {
   display: grid;
   grid-template-columns: minmax(180px, 1.6fr) repeat(3, minmax(145px, 1fr)) auto;
@@ -295,6 +300,11 @@
   font-size: 34px;
 }
 
+.empty-icon .icon-svg {
+  width: 34px;
+  height: 34px;
+}
+
 .empty-state h3 {
   margin: 8px 0;
   font-family: var(--font-heading);
@@ -353,6 +363,11 @@
 .modal-close:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.modal-close .icon-svg {
+  width: 18px;
+  height: 18px;
 }
 
 .certificate-modal > img {

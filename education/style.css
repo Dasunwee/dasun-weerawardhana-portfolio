@@ -60,6 +60,11 @@ body.education-page {
   font-size: 17px;
 }
 
+.community-icon .icon-svg {
+  width: 21px;
+  height: 21px;
+}
+
 .community-card .date {
   margin: 0;
   color: var(--muted);
@@ -97,6 +102,77 @@ body.education-page {
   line-height: 1.75;
 }
 
+.campus-memories-section {
+  padding-top: 88px;
+}
+
+.campus-memory-card {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0;
+  padding: 14px;
+  border-color: rgba(67, 217, 160, 0.3);
+  background:
+    linear-gradient(145deg, rgba(67, 217, 160, 0.045), transparent 58%),
+    var(--card);
+}
+
+.campus-memory-image {
+  display: block;
+  width: 100%;
+  max-height: 680px;
+  aspect-ratio: 3 / 2;
+  border: 1px solid rgba(67, 217, 160, 0.38);
+  border-radius: 10px;
+  object-fit: contain;
+  object-position: center;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.campus-memory-card:hover .campus-memory-image {
+  transform: scale(1.006);
+  border-color: rgba(67, 217, 160, 0.72);
+  box-shadow: 0 0 24px rgba(67, 217, 160, 0.12);
+}
+
+.campus-memory-caption .memory-caption-label {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.campus-memory-caption {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 20px 8px 6px;
+  padding-left: 18px;
+  border-left: 2px solid var(--accent);
+}
+
+.campus-memory-caption h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 2.5vw, 22px);
+  line-height: 1.35;
+}
+
+.campus-memory-caption p {
+  max-width: 72ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.campus-memory-caption .memory-caption-label {
+  flex: 0 0 auto;
+  padding-top: 5px;
+}
+
 @media (max-width: 640px) {
   .communities-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -105,5 +181,12 @@ body.education-page {
   .community-card {
     min-height: 0;
     padding: 21px;
+  }
+
+  .campus-memory-caption {
+    flex-direction: column;
+    gap: 10px;
+    margin: 18px 4px 4px;
+    padding-left: 14px;
   }
 }

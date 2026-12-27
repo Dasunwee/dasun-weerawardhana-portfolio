@@ -61,6 +61,19 @@ ul {
   outline-offset: 4px;
 }
 
+.icon-svg {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  vertical-align: middle;
+}
+
+.btn > .icon-svg {
+  width: 16px;
+  height: 16px;
+}
+
 .skip-link {
   position: absolute;
   top: 10px;
@@ -215,18 +228,18 @@ ul {
   transition: transform var(--transition);
 }
 
-.theme-toggle-thumb::before {
-  font-size: 15px;
-  line-height: 1;
-  content: "☾";
+.theme-toggle-thumb .icon-svg {
+  width: 14px;
+  height: 14px;
 }
 
 .theme-toggle[aria-checked="true"] .theme-toggle-thumb {
   transform: translateX(24px);
 }
 
-.theme-toggle[aria-checked="true"] .theme-toggle-thumb::before {
-  content: "☼";
+.theme-toggle[aria-checked="true"] .theme-icon-moon,
+.theme-toggle[aria-checked="false"] .theme-icon-sun {
+  display: none;
 }
 
 .theme-toggle:hover .theme-toggle-track {
@@ -381,6 +394,11 @@ section {
   margin-bottom: 12px;
   color: var(--accent);
   font-size: 30px;
+}
+
+.card-icon .icon-svg {
+  width: 30px;
+  height: 30px;
 }
 
 .content-card h3 {
@@ -553,8 +571,16 @@ section {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--muted);
   transition: color var(--transition);
+}
+
+.footer-links .icon-svg {
+  width: 15px;
+  height: 15px;
 }
 
 .footer-links a:hover {
@@ -566,18 +592,25 @@ section {
   right: 25px;
   bottom: 25px;
   z-index: 90;
+  display: grid;
   width: 43px;
   height: 43px;
+  place-items: center;
   transform: translateY(10px);
   border: 0;
   border-radius: 10px;
   background: var(--accent);
   color: #080D12;
-  font-size: 22px;
+  font-size: 0;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
   transition: var(--transition);
+}
+
+.back-top .icon-svg {
+  width: 22px;
+  height: 22px;
 }
 
 .back-top.show {

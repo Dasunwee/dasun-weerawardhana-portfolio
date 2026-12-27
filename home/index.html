@@ -25,6 +25,8 @@
 
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../cv-popup.css">
+  <script src="../cv-popup.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 
@@ -81,7 +83,10 @@
     <button class="theme-toggle" id="theme" type="button"
       role="switch" aria-checked="false" aria-label="Light theme">
       <span class="theme-toggle-track" aria-hidden="true">
-        <span class="theme-toggle-thumb"></span>
+        <span class="theme-toggle-thumb">
+          <svg class="icon-svg theme-icon-moon"><use href="../assets/images/icons.svg#icon-moon"></use></svg>
+          <svg class="icon-svg theme-icon-sun"><use href="../assets/images/icons.svg#icon-sun"></use></svg>
+        </span>
       </span>
     </button>
 
@@ -122,10 +127,21 @@
           Contact me
         </a>
 
+        <a class="btn btn-primary cv-download-btn"
+          href="../assets/documents/Dasun_Weerawardhana_CV.pdf"
+          download="Dasun_Weerawardhana_CV.pdf"
+          aria-label="Download Dasun Weerawardhana's CV">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 2.5v10m0 0 3.5-3.5M10 12.5 6.5 9M3.5 13.5v3h13v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Download My CV
+        </a>
+
         <a class="btn btn-outline"
           href="https://www.linkedin.com/in/dasunweerawardhana"
           target="_blank"
           rel="noopener noreferrer">
+          <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-linkedin"></use></svg>
           LinkedIn
         </a>
 
@@ -239,7 +255,7 @@
           is a supporting part of my professional experience.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="../about/index.html">Read More About Me ↗</a>
+          <a class="btn btn-primary" href="../about/index.html">Read More About Me <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
         </div>
       </div>
       <aside class="content-card focus-card">
@@ -266,42 +282,42 @@
     <div class="content-grid skills-grid">
       <article class="content-card skill-card">
         <span class="card-index">01 / SECURITY</span>
-        <div class="card-icon" aria-hidden="true">◈</div>
+        <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-shield-check"></use></svg></div>
         <h3>Cybersecurity &amp; Network Security</h3>
         <p>Security fundamentals with a focus on network defense and visibility.</p>
         <ul class="tags"><li>Network Defense</li><li>Network Security</li><li>FortiGate · foundations</li><li>Wireshark · foundations</li></ul>
       </article>
       <article class="content-card skill-card">
         <span class="card-index">02 / NETWORKS</span>
-        <div class="card-icon" aria-hidden="true">⌘</div>
+        <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-network"></use></svg></div>
         <h3>Networking</h3>
         <p>Core networking concepts and practical troubleshooting.</p>
         <ul class="tags"><li>Cisco</li><li>TCP/IP</li><li>Routing &amp; Switching</li><li>VLANs</li><li>DNS / DHCP</li></ul>
       </article>
       <article class="content-card skill-card">
         <span class="card-index">03 / SYSTEMS</span>
-        <div class="card-icon" aria-hidden="true">▣</div>
+        <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-server"></use></svg></div>
         <h3>System Administration</h3>
         <p>Administration fundamentals across common operating systems and services.</p>
         <ul class="tags"><li>Windows Server</li><li>Active Directory</li><li>Linux</li><li>System Administration</li></ul>
       </article>
       <article class="content-card skill-card">
         <span class="card-index">04 / CLOUD &amp; PRODUCTIVITY</span>
-        <div class="card-icon" aria-hidden="true">☁</div>
+        <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-cloud"></use></svg></div>
         <h3>Cloud &amp; Microsoft 365</h3>
         <p>Microsoft 365 administration and security with introductory cloud knowledge.</p>
         <ul class="tags"><li>Microsoft 365</li><li>M365 Administration</li><li>M365 Security</li><li>Azure · fundamentals</li></ul>
       </article>
       <article class="content-card skill-card">
         <span class="card-index">05 / SUPPORT</span>
-        <div class="card-icon" aria-hidden="true">⚙</div>
+        <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-settings"></use></svg></div>
         <h3>IT Support</h3>
         <p>Supporting users and maintaining reliable everyday IT operations.</p>
         <ul class="tags"><li>Technical Support</li><li>Troubleshooting</li><li>Hardware</li><li>Documentation</li></ul>
       </article>
     </div>
     <div class="section-action">
-      <a class="btn btn-outline" href="../skills/index.html">Explore All Skills ↗</a>
+      <a class="btn btn-outline" href="../skills/index.html">Explore All Skills <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
     </div>
   </section>
 
@@ -337,7 +353,7 @@
       </li>
     </ol>
     <div class="section-action">
-      <a class="btn btn-outline" href="../experience/index.html">View Full Experience ↗</a>
+      <a class="btn btn-outline" href="../experience/index.html">View Full Experience <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
     </div>
   </section>
 
@@ -349,12 +365,12 @@
     </div>
     <article class="content-card education-card">
       <span class="card-index">DEGREE REQUIREMENTS COMPLETED</span>
-      <div class="card-icon" aria-hidden="true">⌘</div>
+      <div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-network"></use></svg></div>
       <h3>BIT (Hons), Networking &amp; Mobile Computing</h3>
       <p class="org">Horizon Campus · Malabe</p>
       <p>Completed degree requirements with a focus on networking and mobile computing.</p>
       <div class="hero-actions">
-        <a class="btn btn-outline" href="../education/index.html">View Education ↗</a>
+        <a class="btn btn-outline" href="../education/index.html">View Education <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
       </div>
     </article>
   </section>
@@ -403,7 +419,7 @@
       </article>
     </div>
     <div class="section-action">
-      <a class="btn btn-primary" href="../projects/index.html">View All Projects ↗</a>
+      <a class="btn btn-primary" href="../projects/index.html">View All Projects <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
     </div>
   </section>
 
@@ -415,28 +431,28 @@
     </div>
     <div class="content-grid certification-grid">
       <article class="content-card certificate-card">
-        <span class="card-index">CYBERSECURITY</span><div class="card-icon" aria-hidden="true">◈</div>
+        <span class="card-index">CYBERSECURITY</span><div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-shield-check"></use></svg></div>
         <h3>Introduction to Cybersecurity</h3>
       </article>
       <article class="content-card certificate-card">
-        <span class="card-index">PROGRAMMING</span><div class="card-icon" aria-hidden="true">⌘</div>
+        <span class="card-index">PROGRAMMING</span><div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-code"></use></svg></div>
         <h3>Python Essentials 1</h3>
       </article>
       <article class="content-card certificate-card">
-        <span class="card-index">PROGRAMMING</span><div class="card-icon" aria-hidden="true">⌘</div>
+        <span class="card-index">PROGRAMMING</span><div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-code"></use></svg></div>
         <h3>Python Bootcamp</h3>
       </article>
       <article class="content-card certificate-card">
-        <span class="card-index">ARTIFICIAL INTELLIGENCE</span><div class="card-icon" aria-hidden="true">⌘</div>
+        <span class="card-index">ARTIFICIAL INTELLIGENCE</span><div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-sparkles"></use></svg></div>
         <h3>AI for All: From Basics to GenAI Practice</h3>
       </article>
       <article class="content-card certificate-card">
-        <span class="card-index">ARTIFICIAL INTELLIGENCE</span><div class="card-icon" aria-hidden="true">⌘</div>
+        <span class="card-index">ARTIFICIAL INTELLIGENCE</span><div class="card-icon" aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-sparkles"></use></svg></div>
         <h3>Understanding Agentic AI</h3>
       </article>
     </div>
     <div class="section-action">
-      <a class="btn btn-outline" href="../certifications/index.html">View All Certifications ↗</a>
+      <a class="btn btn-outline" href="../certifications/index.html">View All Certifications <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
     </div>
   </section>
 
@@ -450,16 +466,16 @@
       </p>
       <p class="contact-location"><span class="status-dot"></span> Sri Lanka</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="mailto:dasunweerawardhana@gmail.com">Email Me ↗</a>
-        <a class="btn btn-outline" href="../contact/index.html">Explore More ↗</a>
+        <a class="btn btn-primary" href="mailto:dasunweerawardhana@gmail.com"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-mail"></use></svg>Email Me</a>
+        <a class="btn btn-outline" href="../contact/index.html">Explore More <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up-right"></use></svg></a>
       </div>
     </div>
     <div class="content-card contact-links">
       <a href="https://www.linkedin.com/in/dasunweerawardhana" target="_blank" rel="noopener noreferrer">
-        <span class="contact-link-label">LINKEDIN</span><strong>Connect professionally</strong><span aria-hidden="true">↗</span>
+        <span class="contact-link-label"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-linkedin"></use></svg>LINKEDIN</span><strong>Connect professionally</strong><span aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-external-link"></use></svg></span>
       </a>
       <a href="https://github.com/Dasunwee" target="_blank" rel="noopener noreferrer">
-        <span class="contact-link-label">GITHUB</span><strong>Explore my profile</strong><span aria-hidden="true">↗</span>
+        <span class="contact-link-label"><svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-github"></use></svg>GITHUB</span><strong>Explore my profile</strong><span aria-hidden="true"><svg class="icon-svg"><use href="../assets/images/icons.svg#icon-external-link"></use></svg></span>
       </a>
     </div>
   </section>
@@ -488,12 +504,14 @@
       <a href="https://www.linkedin.com/in/dasunweerawardhana"
         target="_blank"
         rel="noopener noreferrer">
+        <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-linkedin"></use></svg>
         LinkedIn
       </a>
 
       <a href="https://github.com/Dasunwee"
         target="_blank"
         rel="noopener noreferrer">
+        <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#brand-github"></use></svg>
         GitHub
       </a>
 
@@ -511,7 +529,7 @@
 <button class="back-top" id="top"
   type="button"
   aria-label="Back to top">
-  ↑
+  <svg class="icon-svg" aria-hidden="true"><use href="../assets/images/icons.svg#icon-arrow-up"></use></svg>
 </button>
 
 </body>

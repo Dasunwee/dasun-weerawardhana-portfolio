@@ -23,7 +23,13 @@ body.skills-page {
 }
 
 .focus-mark {
-  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.focus-mark .icon-svg {
+  width: 17px;
+  height: 17px;
 }
 
 .competencies-section,
@@ -70,6 +76,11 @@ body.skills-page {
   font-size: 17px;
 }
 
+.skill-icon .icon-svg {
+  width: 20px;
+  height: 20px;
+}
+
 .skill-card h3 {
   min-height: 2.7em;
   margin-bottom: 16px;
@@ -99,6 +110,16 @@ body.skills-page {
   font-size: 10px;
   line-height: 1.5;
   overflow-wrap: anywhere;
+}
+
+.brand-skill {
+  gap: 6px;
+}
+
+.brand-skill .icon-svg {
+  width: 15px;
+  height: 15px;
+  color: var(--accent);
 }
 
 .skill-list .supporting-skill {
@@ -211,6 +232,11 @@ body.skills-page {
   background: rgba(67, 217, 160, 0.08);
   color: var(--accent);
   font-size: 18px;
+}
+
+.strength-card > span .icon-svg {
+  width: 20px;
+  height: 20px;
 }
 
 .strength-card h3 {

@@ -11,6 +11,7 @@ const filters = document.querySelector("#credential-filters");
 const modal = document.querySelector("#certificate-modal");
 const modalTitle = document.querySelector("#certificate-modal-title");
 const modalImage = document.querySelector("#certificate-modal-image");
+const iconsUrl = new URL("../assets/images/icons.svg", document.currentScript.src).href;
 
 const learningTypes = new Set([
   "Course Completion",
@@ -49,6 +50,13 @@ function createElement(tag, className, text) {
 
 function addActionLink(container, href, label, external) {
   const link = createElement("a", "credential-action", label);
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+  icon.setAttribute("class", "icon-svg");
+  icon.setAttribute("aria-hidden", "true");
+  use.setAttribute("href", `${iconsUrl}#icon-external-link`);
+  icon.append(use);
+  link.append(icon);
   link.href = href;
   if (external) {
     link.target = "_blank";
@@ -118,7 +126,7 @@ function createCredentialCard(credential, index) {
   if (credential.certificateFile) {
     const file = credential.certificateFile;
     if (/\.pdf$/i.test(file)) {
-      addActionLink(actions, file, "View Certificate ↗", true);
+      addActionLink(actions, file, "View Certificate", true);
     } else if (/\.(png|jpe?g|gif|webp|svg)$/i.test(file)) {
       const preview = createElement("button", "credential-action", "View Certificate");
       preview.type = "button";
@@ -127,7 +135,7 @@ function createCredentialCard(credential, index) {
     }
   }
   if (credential.credentialUrl) {
-    addActionLink(actions, credential.credentialUrl, "Verify Credential ↗", true);
+    addActionLink(actions, credential.credentialUrl, "Verify Credential", true);
   }
   if (actions.childElementCount) card.append(actions);
   return card;
